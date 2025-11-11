@@ -1,0 +1,142 @@
+# ===== Python/Django =====
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+direnv/
+.eggs/
+.eggs-info/
+*.egg-info/
+.installed.cfg
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg
+
+# Virtual environments
+venv/
+venv*/
+.venv/
+ENV/
+env/
+.env/
+.env.*
+
+# Pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# pyproject / poetry
+poetry.lock
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.pytest_cache/
+.cache/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+.tox/
+
+# Django
+*.log
+*.pot
+*.pyc
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Migrations - keep migrations under source control, do not ignore
+# migrations/
+
+# ===== Node / Frontend (Vite/React) =====
+# Dependencies
+/frontend/med-link/node_modules/
+/node_modules/
+
+# Vite / build output
+/frontend/med-link/dist/
+/dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files for frontend
+/frontend/med-link/.env
+frontend/med-link/.env
+.env.local
+.env.*.local
+
+# ===== IDEs & editors =====
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# JetBrains
+*.iml
+
+# other
+logs/
+*.log
+
+# Sensitive files
+*.pem
+*.key
+
+# System files
+*.swp
+
+# Optional: exclude local build artifacts and temp files
+*.tmp
+*.temp
+
+# Coverage and test reports
+coverage/
+
+# Yarn Integrity
+.yarn-integrity
+
+# Misc
+*.bak
+*.orig
+
+# Ensure Git won't accidentally add large database or media
+backend/med_link/db.sqlite3
+backend/med_link/media/
+
+# Allow editors to keep workspace settings out of git
+.vscode/
+
+# End of .gitignore
